@@ -1,1 +1,1 @@
-echo "Stupidest C2 ever. Like seriously"
+cat /etc/passwd
